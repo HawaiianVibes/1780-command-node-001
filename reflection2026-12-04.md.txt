@@ -1,0 +1,5 @@
+reflection/2026-12-04.md
+
+# 2026-12-04
+
+Split the project into mesh-dev and box tracks. Mesh feels like the harder problem, so it gets its own space to be solved on the bench with the laptops I already have. The box track is where the money and physical modifications will happen. There’s more room in the 1780 than I expected. Keeping cost low and using existing hardware for as long as possible.
