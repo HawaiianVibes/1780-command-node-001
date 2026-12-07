@@ -1,0 +1,39 @@
+POWER_BUDGET.md
+
+# Power Budget — Pelican 1780 Command Node
+
+**Owner:** [HawaiianVibes](https://github.com/HawaiianVibes)  
+**Last updated:** 2026-12-04
+
+## Estimated (pre-build)
+| Load | Avg Watts | Peak Watts | Notes |
+|------|-----------|------------|-------|
+| Starlink Mini | 25–40 | ~60 | DC-native, external |
+| Compute (laptop or Pi) | 8–15 | ~20 | Offline compute / mesh |
+| Monitor / interface | 5–10 | ~15 | Optional |
+| Overhead / converters | 5–10 | — | Efficiency losses |
+| **Total continuous** | **~50–70** | | Target for Phase 1 |
+
+## Measured (fill after testing)
+| Date | Load | Measured Avg (W) | Measured Peak (W) | Conditions | Notes |
+|------|------|------------------|-------------------|------------|-------|
+| | | | | | |
+
+## Runtime Targets
+- Phase 1 goal: 4–8 hours of Starlink + light compute on battery
+- Solar top-up: enough to extend indefinitely in good conditions
+- Vehicle input: available as backup
+
+## Solar Charging
+**Daily energy estimate (8–12 h use):** ~400–800 Wh
+
+| Panel Size | Expected Real Output | Best For | Notes |
+|------------|----------------------|----------|-------|
+| 100 W | ~60–80 W | Minimum / daytime-only | Marginal in PNW or clouds |
+| **200 W** | ~120–160 W | Recommended Phase 1 | Good surplus + battery top-up |
+| 300 W+ | ~180–240 W | Cloudy conditions / higher loads | More weight / cost |
+
+**Recommended architecture:** Foldable panel(s) → MPPT → LiFePO4 battery → regulated DC to loads.  
+Never run Starlink Mini directly from a panel.
+
+**Phase 1 starting point:** 1× 200 W foldable + 20 A MPPT.

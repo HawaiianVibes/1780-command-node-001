@@ -1,0 +1,17 @@
+DECISIONS.md
+
+# Decision Log — Pelican 1780 Command Node
+
+**Owner:** [HawaiianVibes](https://github.com/HawaiianVibes)  
+**Last updated:** 2026-12-04
+
+| Date | Decision | Options Considered | Chosen | Reason | Revisit? |
+|------|----------|--------------------|--------|--------|----------|
+| 2026-12-03 | Start with Pelican 1780 | Larger cases, smaller cases, custom | 1780 | Already owned, good size for portable node | No |
+| 2026-12-03 | Power-first build order | Compute-first, full system at once | Power first | Enables real testing before more spend | No |
+| 2026-12-03 | Solar sizing for Phase 1 | 100 W, 200 W, 300 W+ | 200 W foldable + 20 A MPPT | Good balance of surplus, weight, and cost | Yes (after field testing) |
+| 2026-12-04 | Drop Raspberry Pis for now | Use existing laptops only | Laptops first | Make it work with what I have; buy 2 Pis later | Yes |
+| 2026-12-04 | Mesh is separate track | Combined with box work | Separate mesh-dev folder | Mesh is the hardest part; solve it on the bench first | No |
+
+## How to use
+Add a new row when a meaningful choice is made. Keep reasons short. Mark “Revisit?” if the decision depends on field testing.

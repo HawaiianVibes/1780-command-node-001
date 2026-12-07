@@ -1,0 +1,28 @@
+.gitignore
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs and temp
+*.log
+tmp/
+temp/
+
+# Python / local env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+
+# CAD / large binaries
+*.stl
+*.step
+*.iges
+*.dwg
+*.dxf

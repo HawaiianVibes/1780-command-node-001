@@ -1,0 +1,20 @@
+TOOLS.md
+
+# Tools & Workspace
+
+**Owner:** [HawaiianVibes](https://github.com/HawaiianVibes)
+
+## Documentation tools (ready now)
+- Markdown files in this repo
+- Recommended structure already created
+
+## Physical tools needed before first power purchase
+- Multimeter (for real power measurements)
+- Basic hand tools for foam cutting and cable management
+- Label maker or tape (for connectors)
+
+## Next purchase gate
+Do not order power components until:
+1. Starlink Mini real-world draw is measured (or conservatively estimated)
+2. Battery capacity target is written down in POWER_BUDGET.md
+3. Connector standards are decided and logged in DECISIONS.md

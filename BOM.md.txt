@@ -1,0 +1,26 @@
+BOM.md
+
+# Bill of Materials — Pelican 1780 Command Node
+
+**Owner:** [HawaiianVibes](https://github.com/HawaiianVibes)  
+**Last updated:** 2026-12-04
+
+| Category | Item | Qty | Owned? | Est. Cost | Link / Notes | Why this part |
+|----------|------|-----|--------|-----------|--------------|---------------|
+| Case | Pelican 1780 | 1 | Yes | — | — | Already owned, empty |
+| Comms | Starlink Mini | 1 | Yes | — | — | Primary high-bandwidth path |
+| Compute | Laptops (ASUS, Dell, Samsung) | 3 | Yes | — | — | Mesh-dev nodes |
+| Compute | Raspberry Pi (planned) | 2 | No | | | Future dedicated mesh nodes |
+| Power | LiFePO4 battery | TBD | No | | | Main energy store |
+| Power | MPPT solar charge controller | 1 | No | ~$50–120 | 20 A, LiFePO4 capable | Solar input regulation |
+| Power | Foldable solar panel (200 W) | 1 | No | ~$180–250 | Renogy or equivalent | Primary solar input |
+| Power | DC-DC converters | TBD | No | | | Voltage regulation |
+| Power | Distribution / fusing | TBD | No | | | Safety and modularity |
+| Interface | Foam / padding | TBD | No | | | Custom layout |
+| Interface | Bulkhead connectors | TBD | No | | | External access while closed |
+| Mesh | LoRa boards | 1–2 | No | | | Actual mesh radio testing |
+| Sensors | DS18B20 or similar | 1–2 | No | | | Temperature monitoring in case (with Unos) |
+
+## Notes
+- Only list items that are actually purchased or firmly decided.
+- Update costs after purchase.
